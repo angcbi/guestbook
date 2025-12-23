@@ -22,6 +22,9 @@ resources:
 # default, aiding admins in cluster management. Those roles are
 # not used by the {{ .ProjectName }} itself. You can comment the following lines
 # if you do not want those helpers be installed with your Project.
+- cronjob_admin_role.yaml
+- cronjob_editor_role.yaml
+- cronjob_viewer_role.yaml
 - redis_admin_role.yaml
 - redis_editor_role.yaml
 - redis_viewer_role.yaml

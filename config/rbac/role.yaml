@@ -26,8 +26,27 @@ rules:
   - update
   - watch
 - apiGroups:
+  - batch
+  resources:
+  - jobs
+  verbs:
+  - create
+  - delete
+  - get
+  - list
+  - patch
+  - update
+  - watch
+- apiGroups:
+  - batch
+  resources:
+  - jobs/status
+  verbs:
+  - get
+- apiGroups:
   - webapp.my.domain
   resources:
+  - cronjobs
   - redis
   verbs:
   - create
@@ -40,12 +59,14 @@ rules:
 - apiGroups:
   - webapp.my.domain
   resources:
+  - cronjobs/finalizers
   - redis/finalizers
   verbs:
   - update
 - apiGroups:
   - webapp.my.domain
   resources:
+  - cronjobs/status
   - redis/status
   verbs:
   - get
