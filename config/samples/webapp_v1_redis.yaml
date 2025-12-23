@@ -1,0 +1,11 @@
+apiVersion: webapp.my.domain/v1
+kind: Redis
+metadata:
+  labels:
+    app.kubernetes.io/name: guestbook-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: redis-sample
+spec:
+  size: 1
+  image: registry.in.qingteng.cn/esop-base/image/redis:7.0.15-alpine3.20
+
